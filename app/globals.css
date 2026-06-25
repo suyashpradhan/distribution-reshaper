@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Range input thumb accent colors set via inline style on parent */
+input[type="range"]::-webkit-slider-thumb {
+  background: currentColor;
+}
+input[type="range"]::-moz-range-thumb {
+  background: currentColor;
+  border: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
